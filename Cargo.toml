@@ -75,7 +75,7 @@ solana-program = { default-features = false, version = "^2" }
 solana-program-option = { default-features = false, version = "^2" }
 solana-program-pack = { default-features = false, version = "^2" }
 solana-program-runtime = { default-features = false, version = "^2" }
-solana-program-test = { default-features = false, version = "^2" }
+solana-program-test = { default-features = false, version = "^3" }
 solana-pubkey = { version = "2", default-features = false }
 solana-rent = { default-features = false, version = "^2" }
 solana-reward-info = { default-features = false, version = "^2" }
